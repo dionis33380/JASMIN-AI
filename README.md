@@ -76,12 +76,14 @@ A privacy-focused enterprise artificial intelligence system.
 
 **Denis Aliyev**
 
-IT Manager | AI Developer | Technology Enthusiast
+IT Manager | AI Developer | Technology Innovator
 
 Baku, Azerbaijan
 
-Professional IT experience since 2010.
-
+- Professional IT experience since 2000.
+- IT management at Gazelli Group since 2010.
+- Over 25 years of experience in information technology.
+- Focused on artificial intelligence, enterprise infrastructure, intelligent automation, and innovative software development.
 ---
 
 **JASMIN AI — Building the future with artificial intelligence.**
