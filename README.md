@@ -28,7 +28,8 @@ An AI-powered business automation platform.
 - ERP and 1C integration
 - Multilingual AI assistants
 
-**Status:** 
+**Status:** Under development.
+
 [View Digital Business Demo](demos/digital-business.md)
 
 
