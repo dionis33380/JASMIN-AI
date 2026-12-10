@@ -1,4 +1,6 @@
 
+![JASMIN AI Banner](jasmin-banner.png)
+
 # JASMIN AI
 
 ### Build. Automate. Create.
