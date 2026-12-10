@@ -1,2 +1,91 @@
-# JASMIN-AI
-AI-powered business automation, intelligent agents, animation technology and enterprise AI solutions.
+
+# JASMIN AI
+
+### Build. Automate. Create.
+
+AI Research & Development | Intelligent Automation | Generative AI
+
+---
+
+## About JASMIN AI
+
+JASMIN AI is an independent technology initiative focused on developing practical artificial intelligence solutions for businesses, creative industries, and enterprise environments.
+
+Our mission is to make artificial intelligence accessible, efficient, and useful in real-world applications.
+
+## Our Projects
+
+### 1. JASMIN Digital Business
+
+An AI-powered business automation platform.
+
+- Intelligent AI agents
+- WhatsApp customer communication
+- Automated appointment scheduling
+- Customer service automation
+- ERP and 1C integration
+- Multilingual AI assistants
+
+**Status:** Under development.
+
+### 2. JASMIN Animation Studio
+
+An experimental AI-powered video and animation engine.
+
+- AI video processing
+- Character identity preservation
+- Multi-character scene processing
+- Generative animation
+- Python-based processing pipelines
+- Local AI model integration
+
+**Status:** Active research and prototype testing.
+
+### 3. JASMIN Enterprise AI
+
+A privacy-focused enterprise artificial intelligence system.
+
+- Local large language models
+- Corporate AI assistants
+- Secure internal data processing
+- Business workflow automation
+- Enterprise system integration
+
+**Status:** Architecture and development.
+
+## Technology Stack
+
+- Python
+- ComfyUI
+- Large Language Models
+- Generative AI
+- AI Agents
+- REST APIs
+- Local AI Infrastructure
+- Business System Integration
+
+## Research & Development Goals
+
+- Build reliable and practical AI agents.
+- Improve character consistency in AI-generated video.
+- Reduce business automation costs.
+- Develop secure and scalable AI solutions.
+- Explore advanced AI models and developer tools.
+
+## Project Lead
+
+**Denis Aliyev**
+
+IT Manager | AI Developer | Technology Enthusiast
+
+Baku, Azerbaijan
+
+Professional IT experience since 2010.
+
+---
+
+**JASMIN AI — Building the future with artificial intelligence.**
+
+This repository serves as a public project portfolio. Proprietary source code and confidential business information are not included.
+
+
