@@ -60,7 +60,11 @@ A privacy-focused enterprise artificial intelligence system.
 - Business workflow automation
 - Enterprise system integration
 
+
 **Status:** Architecture and development.
+
+[View Enterprise AI Project](demos/enterprise-ai.md)
+
 
 ## Technology Stack
 
