@@ -28,7 +28,9 @@ An AI-powered business automation platform.
 - ERP and 1C integration
 - Multilingual AI assistants
 
-**Status:** Under development.
+**Status:** 
+[View Digital Business Demo](demos/digital-business.md)
+
 
 ### 2. JASMIN Animation Studio
 
