@@ -84,6 +84,26 @@ A privacy-focused enterprise artificial intelligence system.
 - Reduce business automation costs.
 - Develop secure and scalable AI solutions.
 - Explore advanced AI models and developer tools.
+- 
+## Why Grok for Builders?
+
+We are interested in joining the Grok for Builders
+program to accelerate the development of JASMIN AI.
+
+Our primary objectives are:
+
+- Develop intelligent AI agents using Grok API.
+- Accelerate software development with Grok Build.
+- Explore advanced reasoning and multimodal AI.
+- Improve AI-powered video processing workflows.
+- Build multilingual business automation solutions.
+- Evaluate AI integration in enterprise environments.
+- Provide practical technical feedback to xAI.
+
+Our goal is to transform experimental AI prototypes
+into reliable, practical, real-world solutions.
+
+
 
 ## Project Lead
 
