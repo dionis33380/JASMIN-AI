@@ -44,7 +44,11 @@ An experimental AI-powered video and animation engine.
 - Python-based processing pipelines
 - Local AI model integration
 
+
 **Status:** Active research and prototype testing.
+
+[View Animation Studio Project](demos/animation-studio.md)
+
 
 ### 3. JASMIN Enterprise AI
 
